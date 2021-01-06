@@ -8,6 +8,6 @@ Welcome to the Findto documentation.
 
 ### Legal
 
-- [Privacy Policy](https://github.com/hoppscotch/hoppscotch/wiki/Collections)
+- [Privacy Policy](https://github.com/lucasmezs/findto/wiki/privacy-policy)
 - Terms of Use
 - Open Source Licences
