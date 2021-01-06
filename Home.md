@@ -1,4 +1,4 @@
-Welcome to the Findto Wiki!
+Welcome to the Findto documentation.
 
 ### Findto App
 
