@@ -1,10 +1,8 @@
-Welcome to the Findto documentation.
-
 # Findto
 
-Findto is an open source Web search tool.
+Welcome to the Findto documentation. Findto is an open source Web search tool. Here you will find everything detailed.
 
-
+## Features
 
 ## Legal
 - [Privacy Policy](https://github.com/lucasmezs/findto/wiki/privacy-policy)
