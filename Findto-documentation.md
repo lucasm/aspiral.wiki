@@ -8,5 +8,5 @@ Findto is an open source Web search app. Here you will find everything detailed.
 
 ## Legal
 - [Privacy Policy](https://github.com/lucasmezs/findto/wiki/privacy-policy)
-- [Terms of Use](https://github.com/lucasmezs/findto/wiki/terms-of-use)
+- [Terms of Use](https://github.com/lucasmezs/findto/wiki/terms-of-service)
 - [Open Source Licences](https://github.com/lucasmezs/findto/wiki/open-source-licenses)
