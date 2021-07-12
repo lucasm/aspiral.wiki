@@ -1,6 +1,6 @@
-# Findto docs
+## Welcome to the Findto documentation
 
-Welcome to the Findto documentation. Findto is an open source Web search app. Here you will find everything detailed.
+Findto is an open source Web search app. Here you will find everything detailed.
 
 ## App features
 
