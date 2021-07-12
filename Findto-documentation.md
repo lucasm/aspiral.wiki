@@ -1,4 +1,4 @@
-## Welcome to the Findto documentation
+## Welcome
 
 Findto is an open source Web search app. Here you will find everything detailed.
 
