@@ -2,7 +2,7 @@
 
 Findto is an open source Web search app. Here you will find everything about, detailed.
 
-## App features
+## App
 
 - [List of external APIs](https://github.com/lucasmezs/findto/wiki/list-of-external-apis)
 
