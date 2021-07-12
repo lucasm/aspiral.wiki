@@ -4,6 +4,8 @@ Findto is an open source Web search app. Here you will find everything about, de
 
 ## App
 
+Findto is a static web application backed by a simple web service to pre-process APIs calls from external resources. 
+
 - [List of external APIs](https://github.com/lucasmezs/findto/wiki/list-of-external-apis)
 
 ## Legal
