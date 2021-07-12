@@ -1,6 +1,6 @@
-## Welcome
+## Welcome!
 
-Findto is an open source Web search app. Here you will find everything detailed.
+Findto is an open source Web search app. Here you will find everything about, detailed.
 
 ## App features
 
