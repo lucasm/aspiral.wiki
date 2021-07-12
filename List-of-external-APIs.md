@@ -1,4 +1,6 @@
-Findto uses external services to provide contextual data and trends. We are proud to be powered by these amazing public APIs:
+Findto uses external services to provide contextual data and trends.
+
+We are proud to be powered by these amazing public APIs:
 
 - [Web Speech API](https://developer.mozilla.org/docs/Web/API/Web_Speech_API) — speech recognition
 - [Web Storage API](https://developer.mozilla.org/docs/Web/API/Web_Storage_API) — caching
