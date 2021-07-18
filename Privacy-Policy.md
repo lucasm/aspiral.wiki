@@ -1,3 +1,7 @@
+## General
+
+See [Lucas Menezes Privacy](https://lucasm.dev/privacy)
+
 ## Data colleted
 
 Findto just redirect you to external services, by design, sending clean URLs parameters to avoid default tracking of search services. Note that, even with this effort, some of them can still track your searches and collect your personal data using other methods to identify you, like cookies and device fingerprint.
