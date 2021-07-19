@@ -3,11 +3,13 @@
 The search providers available on Findto are chosen by two parameters:
 
 1. The relevance for the open Web
-1. The level of popularity
+1. Popularity
 
-Comparatives tools like AlternativeTo, Alexa and SimilarWeb are used to define the most popular services and alternatives. See below the list of search providers grouped by category.
+Market comparatives tools (AlternativeTo, Alexa, SimilarWeb) are used to define the most popular services and alternatives.
 
-<details><summary>Web — Find everything with search engines.</summary>
+See below the list of search providers grouped by category.
+
+<details><summary>Web — Find everything</summary>
 <code>
 Google, Bing, DuckDuckGo, Yahoo, Qwant, Startpage, searx, Yandex, Baidu, Info, Yippy, Mojeek, Swisscows, Gibiru
 </code>
