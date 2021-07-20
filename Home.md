@@ -4,7 +4,7 @@ Findto is an open source Web search app. Here you will find everything about, de
 
 ## App structure
 
-Findto is a front-end static Web application (vanilla JavaScript PWA) backed by a back-end Web service (Express.js) to pre-process APIs calls from external resources. 
+Findto is a front-end static Web application (vanilla JavaScript PWA) available on https://findto.app/ backed by a back-end Web service (Express.js) served on https://findto.herokuapp.com/ to pre-process APIs calls from external resources.
 
 - [List of Search Providers](https://github.com/lucasmezs/findto/wiki/list-of-search-providers)
 - [List of External APIs](https://github.com/lucasmezs/findto/wiki/list-of-external-apis)
