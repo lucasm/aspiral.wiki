@@ -1,5 +1,3 @@
-# Search providers
-
 The search providers available on Findto are chosen by two parameters:
 
 1. The relevance for the open Web
