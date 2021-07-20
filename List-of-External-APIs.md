@@ -2,8 +2,8 @@ Findto uses external services to provide contextual data and trends.
 
 We are proud to be powered by these amazing public APIs:
 
-- [Web Speech API](https://developer.mozilla.org/docs/Web/API/Web_Speech_API) — speech recognition
-- [Web Storage API](https://developer.mozilla.org/docs/Web/API/Web_Storage_API) — caching
+- [Web Speech API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Speech_API) — speech recognition
+- [Web Storage API](https://developer.mozilla.org/en-US/docs/Web/API/Web_Storage_API) — caching
 - [Bing Autosuggest API](https://azure.microsoft.com/services/cognitive-services/autosuggest) — autosuggestions
 - [Privacy Monitor API](https://www.privacymonitor.com/api) — privacy scores
 - [OpenWeatherMap API](https://openweathermap.org) — weather forecasting
