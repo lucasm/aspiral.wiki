@@ -1,4 +1,4 @@
-## Welcome to Findto Wiki 👋🏾
+## Welcome to Findto Wiki 👋🏻
 
 Findto is an open source AI-powered Web search app. Here you will find everything about technical details.
 
