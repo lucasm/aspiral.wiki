@@ -1,17 +1,21 @@
-## Welcome to Findto Wiki 👋🏻
+## Welcome!
 
 Here you will find everything about Findto technical details.
 
-## App
+## Stack
 
-Findto is a Progressive Web Application (PWA) built with React using Next.js framework.
+Findto is
 
-Findto is available on https://findto.app/ backed by a back-end Web service served on (under construction) to pre-process APIs calls from external resources.
+- A Progressive Web Application (PWA) available on https://findto.app/
+- Built in React with Next.js framework
+- Backed by external APIs services, and an internal API to pre-process APIs calls from external resources
 
-- [List of Search Providers](https://github.com/lucasmezs/findto/wiki/list-of-search-providers)
+## Resources
+
+- [List of Search Sources](https://github.com/lucasmezs/findto/wiki/list-of-search-providers)
 - [List of External APIs](https://github.com/lucasmezs/findto/wiki/list-of-external-apis)
 
-## Legal
+## Other links
 - [Community Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/)
 - [Privacy Policy](https://findto.com/privacy)
 - [Terms of Service](https://findto.com/terms)
